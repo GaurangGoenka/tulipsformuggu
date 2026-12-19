@@ -1,0 +1,53 @@
+// All site copy, palette values and animation timings live here.
+export const config = {
+  introText: 'Sorry for ruining the surprise',
+  titleText: 'For my lovely princess Muggu',
+  bottomMessage: "I'm going to miss you. Text me when you reach home",
+  petalMessages: [
+    'I like you',
+    "you're a cutie pie",
+    'you make me smile',
+    'my favourite person',
+  ],
+  replayLabel: 'Replay',
+  sceneLabel: 'A bouquet of pink tulips. Drag to rotate, scroll or pinch to zoom, drag with two fingers to pan.',
+  colours: {
+    background: '#050505',
+    ink: '#fff1dc',
+    blush: '#ffb3c7',
+    gold: '#ffcd84',
+    sunset: '#ff9949',
+    halo: '#e64363',
+    // Three-stop gradients in order of shadow, midtone and highlight.
+    tulips: [
+      ['#941547', '#f14d84', '#ffc9d6'],
+      ['#b92857', '#ff7899', '#ffe1da'],
+      ['#8f1848', '#e63870', '#ffb9ce'],
+      ['#c03968', '#ff91b6', '#fff1e6'],
+    ],
+    leaf: ['#0c352b', '#38855b', '#bddb80'],
+    stem: ['#16402b', '#6ba654', '#d8e394'],
+    paper: ['#ae775b', '#f3cfa4', '#fff6d9'],
+    ribbon: ['#92193d', '#f35481', '#ffbfd1'],
+    blossom: ['#c37c51', '#ffe2b0', '#fffbea'],
+  },
+  timings: {
+    // Milliseconds. Stage boundaries are fractions of bouquetMs.
+    typeMs: 1540,
+    holdMs: 2500,
+    fadeMs: 640,
+    bouquetMs: 7300,
+    wrapped: 0.21,
+    arranged: 0.65,
+    tied: 0.81,
+    titleMs: 1050,
+    cardDelayMs: 2000,
+    cardPopMs: 740,
+    messageMs: 4600,
+    idleMs: 3800,
+    turnMs: 115000,
+    shimmerMs: 4300,
+    reduced: { typeMs: 0, holdMs: 850, fadeMs: 200, bouquetMs: 350,
+      titleMs: 180, cardDelayMs: 2000, cardPopMs: 180 },
+  },
+}
